@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "A small, educational npm library for exact fraction math in Javascript.",
   "main": "index.js",
+  "files": [
+    "index.js"
+  ],
   "scripts": {
     "test": "jest",
     "test:coverage": "jest --coverage"
@@ -12,12 +15,12 @@
     "url": "git+https://github.com/muharremozluturk/fraction-kit.git"
   },
   "author": "muharremozluturk",
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/muharremozluturk/fraction-kit/issues"
   },
   "homepage": "https://github.com/muharremozluturk/fraction-kit#readme",
-  "dependencies": {
+  "devDependencies": {
     "jest": "^29.7.0"
   }
 }
